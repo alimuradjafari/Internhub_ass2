@@ -1,4 +1,4 @@
-# InternHub — Cloud-Hosted Internship & Talent Matching Platform
+# InternHub — Talent Matching Platform
 
 **Course:** Web Engineering (CS-344) — Assignment 2  
 **Student:** Ali Murad Jafari   
@@ -19,6 +19,18 @@ InternHub extends the Assignment 1 client-side interface into a full-stack web a
 
 ---
 
+### Initial PHP & MySQL Setup (Windows / CLI)
+
+1. **Locate PHP and check active configuration:**
+   ```bash
+   where php
+   php --ini
+
+## Live Demo
+
+* **Deployed Application:** [https://internhub.infy.click/](https://internhub.infy.click/)
+* **Hosting Environment:** InfinityFree (`htdocs` root with REST/JSON endpoints under `/api/`)
+
 ## Project Structure
 
 ```text
@@ -35,14 +47,3 @@ internhub-assign2/
 ├── app.js                # Vanilla JS async/await Fetch client & non-sensitive localStorage tab pref
 └── README.md             # Documentation, setup guide, test cases, and attribution
 
-### Initial PHP & MySQL Setup (Windows / CLI)
-
-1. **Locate PHP and check active configuration:**
-   ```bash
-   where php
-   php --ini
-
-## Live Demo
-
-* **Deployed Application:** [https://internhub.infy.click/](https://internhub.infy.click/)
-* **Hosting Environment:** InfinityFree (`htdocs` root with REST/JSON endpoints under `/api/`)
