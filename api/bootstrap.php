@@ -29,19 +29,18 @@ function getDb(): PDO
     }
 
     $localConfig = __DIR__ . '/config.local.php';
-        if (is_file($localConfig)) {
-            require $localConfig;
-        }
-
-    
+    if (is_file($localConfig)) {
+        require_once $localConfig;
+    }
 
     $host = getenv('DB_HOST') ?: '127.0.0.1';
     $port = getenv('DB_PORT') ?: '3306';
-    $dbName = getenv('DB_NAME') ?: 'internhub_assign2';
+    $name = getenv('DB_NAME') ?: 'internhub';
     $user = getenv('DB_USER') ?: 'root';
     $pass = getenv('DB_PASS') ?: '';
 
-    $dsn = "mysql:host={$host};port={$port};dbname={$dbName};charset=utf8mb4";
+    $dsn = sprintf('mysql:host=%s;port=%s;dbname=%s;charset=utf8mb4', $host, $port, $name);
+
     $pdo = new PDO($dsn, $user, $pass, [
         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,

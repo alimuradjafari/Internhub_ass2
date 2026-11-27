@@ -41,3 +41,8 @@ internhub-assign2/
    ```bash
    where php
    php --ini
+
+## Live Demo
+
+* **Deployed Application:** [https://internhub.infy.click/](https://internhub.infy.click/)
+* **Hosting Environment:** InfinityFree (`htdocs` root with REST/JSON endpoints under `/api/`)
